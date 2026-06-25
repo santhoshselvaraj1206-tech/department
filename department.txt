@@ -1,0 +1,31 @@
+create database mydatabase; 
+
+drop  database mydatabase; 
+
+create database mydatabase; 
+
+use mydatabase; 
+
+create table employee(empid int, empname varchar(30),salary int,deptid int); 
+
+insert into employee values(2, 'saran',40000,12); 
+
+insert into employee values(2, 'swathi',70000,7); 
+
+select* from employee; 
+
+create table department(deptid int,deptname varchar(30)); 
+
+insert into department values(10,'tl'); 
+
+insert into department values(12,'manager'); 
+
+insert into department values(12,'finance'); 
+
+select * from deparment id 
+
+select deptname from deparment d where exists(select* from employee e where e.deptid=d.deptid); 
+
+select empname from employee where salary > all(select salary from employee from employee where depid=10); 
+
+select empname from  employee where salary from employee where deptid=10); 
